@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From findings to better design · Usability evaluation for beginners · Zuli Maulidati</title>
+<meta name="description" content="Learn to find what makes an app or website hard to use, test it with real people, and turn your findings into better design.">
+<link rel="canonical" href="https://maulidazuli.github.io/lecture-notes/usability-evaluation-for-beginners/from-findings-to-better-design.html">
+<link rel="alternate" hreflang="en" href="https://maulidazuli.github.io/lecture-notes/usability-evaluation-for-beginners/from-findings-to-better-design.html">
+<link rel="alternate" hreflang="id" href="https://maulidazuli.github.io/id/lecture-notes/usability-evaluation-for-beginners/from-findings-to-better-design.html">
+<link rel="alternate" hreflang="x-default" href="https://maulidazuli.github.io/lecture-notes/usability-evaluation-for-beginners/from-findings-to-better-design.html">
+<link rel="alternate" type="application/rss+xml" title="Zuli Maulidati" href="../../feed.xml">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <nav class="topbar" aria-label="Main"><div class="wrap nav">
+  <a class="brand" href="../../index.html"><b aria-hidden="true">ZM.</b><span>Zuli Maulidati</span></a>
+  <p class="langs" role="group" aria-label="Language"><b aria-current="true"><abbr title="English">EN</abbr></b><a href="../../id/lecture-notes/usability-evaluation-for-beginners/from-findings-to-better-design.html" lang="id" hreflang="id" title="Bahasa Indonesia">ID</a></p>
+  <ul>
+  
+    <li><a href="../../index.html">Home</a></li>
+  
+    <li><a href="../../background.html">About</a></li>
+  
+    <li><a href="../../research.html">Research</a></li>
+  
+    <li><a href="../../writing.html">Publications</a></li>
+  
+    <li><a href="../../lecture-notes.html" aria-current="page">Lecture Notes</a></li>
+  
+    <li><a href="../../community.html">Community</a></li>
+  
+    <li><a href="../../blog.html">Blog</a></li>
+  
+  <li><a class="btn contact" href="mailto:zulimaulidati@itats.ac.id"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5h18v13H3Z M3.5 6.5 12 13l8.5-6.5"/></svg>Contact</a></li>
+  </ul>
+</div></nav>
+  <div class="wrap title">
+    <div><p class="crumb"><a href="../../lecture-notes/usability-evaluation-for-beginners.html">Usability evaluation for beginners</a></p><h1>From findings to better design</h1>
+<p>Part 7 of 8</p></div>
+    
+  </div>
+</header>
+
+<main id="main">
+<div class="band"><div class="wrap learn">
+  <article>
+    
+    
+    
+
+
+<div class="prose"><p>A long list of problems does not improve anything by itself. In this part you will decide what to fix first and explain it in a way that others can act on.</p>
+<h2 id="bring-your-findings-together">Bring your findings together</h2>
+<p>Put everything in one list: the problems from your heuristic evaluation and the problems you saw in the user test. Merge the ones that describe the same thing, and note where each one came from.</p>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Evaluation</th>
+<th>User test</th>
+<th>Severity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nothing changes after tapping Pay</td>
+<td>Yes</td>
+<td>2 of 3 people tapped again</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Promotions push the menu off the screen</td>
+<td>Yes</td>
+<td>Nobody mentioned it</td>
+<td>2</td>
+</tr>
+<tr>
+<td>People look for the price before the photo</td>
+<td>No</td>
+<td>3 of 3 people</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>A problem that appears in both columns has strong support. A problem that only users showed you is just as important, because it is something the evaluators could not see.</p>
+<h2 id="decide-what-comes-first">Decide what comes first</h2>
+<p>Compare how serious a problem is with how much work it takes to fix.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Easy to fix</th>
+<th>Hard to fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Serious</strong></td>
+<td>Do it now</td>
+<td>Plan it carefully</td>
+</tr>
+<tr>
+<td><strong>Not serious</strong></td>
+<td>Do it when you have time</td>
+<td>Leave it for later</td>
+</tr>
+</tbody>
+</table>
+<p>If you do not know how much work a change needs, ask someone who builds the system. Do not guess in your report.</p>
+<h2 id="write-recommendations">Write recommendations</h2>
+<p>A recommendation connects the problem, the likely cause, and a change that someone can make.</p>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Likely cause</th>
+<th>Recommendation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>People tap Pay more than once.</td>
+<td>The app gives no sign that the payment has started.</td>
+<td>Show “Processing your payment” and switch the button off until it is finished.</td>
+</tr>
+<tr>
+<td>People cannot compare prices quickly.</td>
+<td>The price is small and sits below the photo.</td>
+<td>Put the price next to the name of the dish.</td>
+</tr>
+</tbody>
+</table>
+<p>Compare “Improve the payment page” with the first row. Only one of them tells the team what to do on Monday morning.</p>
+<h2 id="test-again">Test again</h2>
+<p>A change can solve one problem and create another. Repeat the same tasks with new people and compare the results.</p>
+<h2 id="from-my-research">From my research</h2>
+<p>For the point-of-sale prototype, we made seven revisions, and they addressed all three major problems. We have not yet tested the revised version again, so we cannot claim that it is better. The next step is to watch cashiers use it for real tasks. Saying what you do not know yet is part of good research.</p>
+<h2 id="check-yourself">Check yourself</h2>
+<details>
+<summary>The average SUS score is 80, but two of five people could not pay. Is the app ready?</summary>
+<p>No. SUS tells you what people think, and people can like an app that fails them. Paying is an essential task, so this problem comes first.</p>
+</details>
+<details>
+<summary>What is missing from the recommendation “Make the menu more user-friendly”?</summary>
+<p>It does not say what the problem is, who has it, or what to change. A clearer version is “Show the price next to the name of each dish, because three of three people looked for it first.”</p>
+</details>
+<h2 id="your-turn">Your turn</h2>
+<p>Choose the three most important problems in your list. For each one, write the problem, the likely cause, and one recommendation. If you can, sketch the new screen on paper.</p></div>
+
+    
+    <nav class="turn" aria-label="Previous and next part">
+      <a class="btn" href="../../lecture-notes/usability-evaluation-for-beginners/measure-usability-with-sus.html">Previous: Measure usability with SUS</a>
+      <a class="btn main" href="../../lecture-notes/usability-evaluation-for-beginners/final-project-your-usability-report.html">Next: Final project: your usability report<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16 M14 6l6 6-6 6"/></svg></a>
+      
+    </nav>
+  </article>
+  
+<nav class="outline" aria-label="Contents of these notes">
+  <h2>Contents</h2>
+  
+  <ol>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/what-usability-means.html">What usability means</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/plan-your-evaluation.html">Plan your evaluation</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/the-ten-heuristics.html">The ten heuristics</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/run-a-heuristic-evaluation.html">Run a heuristic evaluation</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/test-with-real-users.html">Test with real users</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/measure-usability-with-sus.html">Measure usability with SUS</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/from-findings-to-better-design.html" aria-current="page">From findings to better design</a></li>
+    <li><a href="../../lecture-notes/usability-evaluation-for-beginners/final-project-your-usability-report.html">Final project: your usability report</a></li>
+  </ol>
+  
+</nav>
+
+</div></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot-main">
+    <a class="brand" href="../../index.html"><b aria-hidden="true">ZM.</b><span>Zuli Maulidati</span></a>
+    <ul aria-label="Profiles"><li><a href="https://www.scopus.com/authid/detail.uri?authorId=59470585000" rel="me"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10.5 17.5a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z M15.7 15.7 21 21"/></svg>Scopus</a></li><li><a href="https://scholar.google.com/citations?user=fkL-iegAAAAJ&amp;hl=en" rel="me"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 9.5 12 5l10 4.5L12 14 2 9.5Z M6 11.5V16c3.5 2.6 8.5 2.6 12 0v-4.5 M22 9.5V15"/></svg>Google Scholar</a></li><li><a href="https://sinta.kemdiktisaintek.go.id/authors/profile/6908004" rel="me"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3 7.5l9 4.5 9-4.5L12 3Z M3 12l9 4.5 9-4.5 M3 16.5 12 21l9-4.5"/></svg>SINTA</a></li><li><a href="https://orcid.org/0009-0001-0244-7418" rel="me"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.5a9.5 9.5 0 1 0 0-19 9.5 9.5 0 0 0 0 19Z M8 10.5V16 M8 7.7v.1 M11.500 8V16h2a4 4 0 0 0 0-8Z"/></svg>ORCID</a></li><li><a href="https://www.linkedin.com/in/zuli-maulidati-755768130" rel="me"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4Z M8 11v5.5 M8 7.6v.1 M12 16.5V11 M12 13.2c.6-1.4 1.5-2.2 2.6-2.2 1.2 0 1.9.8 1.9 2.4v3.1"/></svg>LinkedIn</a></li></ul>
+    <a class="mail" href="mailto:zulimaulidati@itats.ac.id"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5h18v13H3Z M3.5 6.5 12 13l8.5-6.5"/></svg>zulimaulidati@itats.ac.id</a>
+  </div>
+  <p class="small">Surabaya, Indonesia<br>© 2026 Zuli Maulidati</p>
+</div></footer>
+</body>
+</html>
